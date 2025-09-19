@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "title": "Toyota Corolla 2020",
+    "make": "Toyota",
+    "model": "Corolla",
+    "year": 2020,
+    "image": "https://cdn.imagin.studio/getImage?customer=demo&make=Toyota&modelFamily=Corolla&angle=front"
+  },
+  {
+    "id": 2,
+    "title": "Honda Civic 2021",
+    "make": "Honda",
+    "model": "Civic",
+    "year": 2021,
+    "image": "https://cdn.imagin.studio/getImage?customer=demo&make=Honda&modelFamily=Civic&angle=front"
+  },
+  {
+    "id": 3,
+    "title": "Ford Focus 2019",
+    "make": "Ford",
+    "model": "Focus",
+    "year": 2019,
+    "image": "https://cdn.imagin.studio/getImage?customer=demo&make=Ford&modelFamily=Focus&angle=front"
+  },
+  {
+    "id": 4,
+    "title": "Volkswagen Golf 2020",
+    "make": "Volkswagen",
+    "model": "Golf",
+    "year": 2020,
+    "image": "https://cdn.imagin.studio/getImage?customer=demo&make=Volkswagen&modelFamily=Golf&angle=front"
+  },
+  {
+    "id": 5,
+    "title": "BMW 3 Series 2022",
+    "make": "BMW",
+    "model": "3 Series",
+    "year": 2022,
+    "image": "https://cdn.imagin.studio/getImage?customer=demo&make=BMW&modelFamily=3%20Series&angle=front"
+  },
+  {
+    "id": 6,
+    "title": "Mercedes C-Class 2021",
+    "make": "Mercedes-Benz",
+    "model": "C-Class",
+    "year": 2021,
+    "image": "https://cdn.imagin.studio/getImage?customer=demo&make=Mercedes-Benz&modelFamily=C-Class&angle=front"
+  },
+  {
+    "id": 7,
+    "title": "Audi A4 2020",
+    "make": "Audi",
+    "model": "A4",
+    "year": 2020,
+    "image": "https://cdn.imagin.studio/getImage?customer=demo&make=Audi&modelFamily=A4&angle=front"
+  },
+  {
+    "id": 8,
+    "title": "Hyundai Elantra 2021",
+    "make": "Hyundai",
+    "model": "Elantra",
+    "year": 2021,
+    "image": "https://cdn.imagin.studio/getImage?customer=demo&make=Hyundai&modelFamily=Elantra&angle=front"
+  },
+  {
+    "id": 9,
+    "title": "Kia Cerato 2020",
+    "make": "Kia",
+    "model": "Cerato",
+    "year": 2020,
+    "image": "https://cdn.imagin.studio/getImage?customer=demo&make=Kia&modelFamily=Cerato&angle=front"
+  },
+  {
+    "id": 10,
+    "title": "Renault Megane 2019",
+    "make": "Renault",
+    "model": "Megane",
+    "year": 2019,
+    "image": "https://cdn.imagin.studio/getImage?customer=demo&make=Renault&modelFamily=Megane&angle=front"
+  },
+  {
+    "id": 11,
+    "title": "Peugeot 308 2021",
+    "make": "Peugeot",
+    "model": "308",
+    "year": 2021,
+    "image": "https://cdn.imagin.studio/getImage?customer=demo&make=Peugeot&modelFamily=308&angle=front"
+  },
+  {
+    "id": 12,
+    "title": "Opel Astra 2020",
+    "make": "Opel",
+    "model": "Astra",
+    "year": 2020,
+    "image": "https://cdn.imagin.studio/getImage?customer=demo&make=Opel&modelFamily=Astra&angle=front"
+  },
+  {
+    "id": 13,
+    "title": "Škoda Octavia 2020",
+    "make": "Skoda",
+    "model": "Octavia",
+    "year": 2020,
+    "image": "https://cdn.imagin.studio/getImage?customer=demo&make=Skoda&modelFamily=Octavia&angle=front"
+  },
+  {
+    "id": 14,
+    "title": "SEAT Leon 2021",
+    "make": "SEAT",
+    "model": "Leon",
+    "year": 2021,
+    "image": "https://cdn.imagin.studio/getImage?customer=demo&make=SEAT&modelFamily=Leon&angle=front"
+  },
+  {
+    "id": 15,
+    "title": "Mazda 3 2020",
+    "make": "Mazda",
+    "model": "3",
+    "year": 2020,
+    "image": "https://cdn.imagin.studio/getImage?customer=demo&make=Mazda&modelFamily=3&angle=front"
+  },
+  {
+    "id": 16,
+    "title": "Nissan Qashqai 2021",
+    "make": "Nissan",
+    "model": "Qashqai",
+    "year": 2021,
+    "image": "https://cdn.imagin.studio/getImage?customer=demo&make=Nissan&modelFamily=Qashqai&angle=front"
+  },
+  {
+    "id": 17,
+    "title": "Tesla Model 3 2022",
+    "make": "Tesla",
+    "model": "Model 3",
+    "year": 2022,
+    "image": "https://cdn.imagin.studio/getImage?customer=demo&make=Tesla&modelFamily=Model%203&angle=front"
+  },
+  {
+    "id": 18,
+    "title": "Volvo S60 2020",
+    "make": "Volvo",
+    "model": "S60",
+    "year": 2020,
+    "image": "https://cdn.imagin.studio/getImage?customer=demo&make=Volvo&modelFamily=S60&angle=front"
+  },
+  {
+    "id": 19,
+    "title": "Subaru Impreza 2019",
+    "make": "Subaru",
+    "model": "Impreza",
+    "year": 2019,
+    "image": "https://cdn.imagin.studio/getImage?customer=demo&make=Subaru&modelFamily=Impreza&angle=front"
+  },
+  {
+    "id": 20,
+    "title": "Citroën C4 2020",
+    "make": "Citroen",
+    "model": "C4",
+    "year": 2020,
+    "image": "https://cdn.imagin.studio/getImage?customer=demo&make=Citroen&modelFamily=C4&angle=front"
+  }
+]
